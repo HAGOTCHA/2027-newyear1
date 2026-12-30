@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<!-- 核心：完美适配苹果安卓，禁止缩放，适配刘海屏 -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>中国抗衰老促进会创新与应用分会 · 2027元旦贺词</title>
+<!-- 微信分享配置 -->
+<meta property="og:title" content="2027元旦贺词｜中国抗衰老促进会创新与应用分会">
+<meta property="og:description" content="十周年特辑 · 踏歌而行，共启新程">
+<meta property="og:image" content="logo.png">
+<style>
+/* 全局重置，适配所有机型 */
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei",serif;
+  background:#fdf6ec;color:#333;line-height:1.6;overflow-x:hidden;
+  /* 适配苹果底部安全区域 */
+  padding-bottom:env(safe-area-inset-bottom);
+}
+img{max-width:100%;height:auto;display:block}
+.page{width:100%;min-height:100vh;position:relative;padding:20px 16px}
+
+/* 首屏 */
+.hero{background:#b81c24;color:#f7d774;text-align:center;padding:70px 16px 45px;border-bottom:4px solid #f7d774}
+.hero .logo-wrap{
+  width:clamp(80px,22vw,100px);height:clamp(80px,22vw,100px);
+  margin:0 auto 16px;border-radius:50%;background:#fff;
+  display:flex;align-items:center;justify-content:center;padding:6px;
+  box-shadow:0 0 20px rgba(247,215,116,.4)
+}
+.hero .logo-wrap img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hero h1{font-size:clamp(46px,14vw,76px);font-weight:900;letter-spacing:2px;text-shadow:0 2px 4px rgba(0,0,0,.2)}
+.hero p{font-size:clamp(14px,3.8vw,18px);opacity:.95;margin-top:10px}
+.lantern{font-size:clamp(24px,6vw,30px);animation:swing 2s infinite ease-in-out alternate;display:inline-block}
+@keyframes swing{from{transform:translateY(-4px)}to{transform:translateY(4px)}}
+
+/* 贺词 */
+.greeting{background:#fffaf0;padding:45px 16px;text-align:center;border-bottom:1px dashed #e0c89a}
+.greeting .logo-sm{
+  width:clamp(68px,18vw,80px);height:clamp(68px,18vw,80px);
+  margin:0 auto 16px;border-radius:50%;background:#fff;padding:5px;
+  box-shadow:0 2px 8px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center
+}
+.greeting .logo-sm img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.greeting h2{color:#b81c24;font-size:clamp(22px,5.5vw,30px);margin-bottom:16px;line-height:1.4}
+.greeting .content{max-width:360px;margin:0 auto;font-size:clamp(15px,4vw,17px);color:#444;text-align:justify}
+.greeting .content p{margin-bottom:14px;text-indent:2em;line-height:1.8}
+.stamp{
+  color:#b81c24;font-weight:bold;border:2px solid #b81c24;
+  display:inline-block;padding:5px 12px;border-radius:4px;
+  transform:rotate(-5deg);margin-top:18px;font-size:clamp(13px,3.5vw,15px)
+}
+
+/* 时间线 */
+.timeline-section{background:#fdf6ec;padding:45px 16px}
+.section-title{text-align:center;color:#b81c24;font-size:clamp(24px,6.5vw,34px);margin-bottom:6px;font-weight:bold}
+.section-sub{text-align:center;color:#8b5a2b;font-size:clamp(12px,3.2vw,15px);margin-bottom:32px;letter-spacing:1px}
+.timeline{position:relative;max-width:600px;margin:0 auto;padding-left:22px}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:#f7d774}
+.tl-item{
+  position:relative;margin-bottom:36px;background:#fff;
+  border-radius:10px;padding:16px;box-shadow:0 2px 10px rgba(0,0,0,.06)
+}
+.tl-item::before{
+  content:'';position:absolute;left:-27px;top:20px;
+  width:12px;height:12px;border-radius:50%;background:#b81c24;border:2px solid #f7d774
+}
+.tl-date{color:#b81c24;font-weight:bold;font-size:clamp(15px,4vw,17px);margin-bottom:6px}
+.tl-title{font-weight:bold;font-size:clamp(15px,4vw,16px);margin-bottom:10px;color:#333;line-height:1.5}
+.tl-img{
+  width:100%;height:auto;border-radius:8px;margin:10px 0;
+  background:#f0f0f0;min-height:140px;object-fit:cover;
+  /* 解决安卓微信图片加载异常 */
+  -webkit-backface-visibility:hidden;backface-visibility:hidden
+}
+.tl-desc{font-size:clamp(13px,3.5vw,15px);color:#666;line-height:1.7}
+
+/* 数字统计 */
+.stats{background:#b81c24;color:#f7d774;padding:45px 16px;text-align:center}
+.stats h3{font-size:clamp(22px,5.5vw,28px);margin-bottom:24px}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:500px;margin:0 auto}
+.stat-card{
+  background:rgba(255,255,255,.1);padding:18px 10px;border-radius:10px;
+  border:1px solid rgba(247,215,116,.35)
+}
+.stat-num{font-size:clamp(26px,7vw,32px);font-weight:bold;display:block;margin-bottom:4px}
+.stat-text{font-size:clamp(12px,3.2vw,14px);opacity:.95}
+
+/* 文化成果 */
+.culture{background:#fffaf0;padding:35px 16px}
+.cul-card{
+  background:#fff;padding:16px;border-radius:10px;margin-bottom:14px;
+  border-left:4px solid #b81c24;box-shadow:0 2px 8px rgba(0,0,0,.05)
+}
+.cul-card h4{color:#b81c24;margin-bottom:6px;font-size:clamp(15px,4vw,17px)}
+.cul-card p{font-size:clamp(13px,3.5vw,15px);color:#555;line-height:1.7}
+
+/* 结尾底部（重点修复错乱问题） */
+.footer{
+  background:#b81c24;color:#f7d774;padding:55px 16px 45px;text-align:center;
+  /* 适配苹果底部安全区域，防止被遮挡 */
+  padding-bottom:calc(45px + env(safe-area-inset-bottom))
+}
+.footer .icon{font-size:clamp(24px,6vw,28px);margin-bottom:16px}
+.footer h3{font-size:clamp(22px,5.8vw,32px);margin-bottom:22px;letter-spacing:2px;line-height:1.4}
+.footer .msg{
+  max-width:350px;margin:0 auto 32px;
+  font-size:clamp(14px,3.8vw,16px);line-height:1.9;opacity:.95
+}
+.footer .logo-end{
+  width:clamp(60px,16vw,70px);height:clamp(60px,16vw,70px);
+  margin:0 auto 18px;border-radius:50%;background:#fff;padding:4px;
+  display:flex;align-items:center;justify-content:center
+}
+.footer .logo-end img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+/* 底部签名：弹性布局，彻底解决安卓苹果换行错乱 */
+.footer .sign{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  font-size:clamp(13px,3.6vw,16px);line-height:1.8;opacity:.95;
+  padding:0 10px;word-break:break-all
+}
+.footer .sign span{display:block;text-align:center}
+
+/* 滚动淡入动画 */
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* 适配iPhone刘海/灵动岛 */
+@supports (padding: env(safe-area-inset-top)){
+  .hero{padding-top:calc(70px + env(safe-area-inset-top))}
+}
+</style>
+</head>
+<body>
+
+<div class="page hero">
+  <div class="logo-wrap"><img src="logo.png" alt="分会logo"></div>
+  <div class="lantern">🏮</div>
+  <h1>2027</h1>
+  <p>滑动回顾我们的2026</p>
+  <div class="lantern">🏮</div>
+</div>
+
+<div class="page greeting fade-in">
+  <div class="logo-sm"><img src="logo.png" alt="分会logo"></div>
+  <h2>致与我们风雨兼程的您</h2>
+  <div class="content">
+    <p>值此2027年元旦、分会成立十周年之际，回望刚刚过去的2026年，我们步履坚实。</p>
+    <p>从年初的青年公益启动，到人工智能与抗衰老的跨界探索，再到全民科普月的声声回响——每一程都印刻着创新与应用的足迹。</p>
+    <p>分会会歌唱响十年心声，主题征文汇聚同行故事，8场公益科普贯穿全年。十年树木，百年树人，抗衰之路因您而温暖。</p>
+  </div>
+  <div class="stamp">谨贺新禧 · 2027</div>
+</div>
+
+<div class="page timeline-section">
+  <div class="section-title fade-in">✨ 我们的这一年 ✨</div>
+  <div class="section-sub fade-in">MILESTONES · 2026</div>
+  <div class="timeline">
+    <div class="tl-item fade-in">
+      <div class="tl-date">01.10</div>
+      <div class="tl-title">青年抗衰先锋公益活动启动</div>
+      <img src="photo_01.jpg" class="tl-img" loading="lazy" alt="国家人类基因组北方研究中心合影">
+      <div class="tl-desc">走进国家人类基因组北方研究中心，党旗飘扬，科学抗衰青年先锋公益活动拉开帷幕。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">01.13</div>
+      <div class="tl-title">"人工智能+抗衰老"在行动</div>
+      <img src="photo_02.jpg" class="tl-img" loading="lazy" alt="司南生命科技签约">
+      <div class="tl-desc">司南生命科技与中国抗衰老促进会战略合作签约，共探AI抗衰新边界。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">01.23</div>
+      <div class="tl-title">走进数坤科技</div>
+      <img src="photo_03.jpg" class="tl-img" loading="lazy" alt="数坤科技合影">
+      <div class="tl-desc">探访数坤科技，交流医疗AI与抗衰老技术的深度融合。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">03.14</div>
+      <div class="tl-title">第三届执委会第二次扩大会议</div>
+      <div class="tl-desc">凝聚共识，谋划新篇，推进分会各项工作稳步前行。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">05.11</div>
+      <div class="tl-title">聚焦心理资本·工作重启预备会</div>
+      <div class="tl-desc">关注心理健康与抗衰的内在联结，蓄力再出发。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">08.13</div>
+      <div class="tl-title">以算法续岐黄薪火</div>
+      <img src="photo_04.jpg" class="tl-img" loading="lazy" alt="宇树科技参观">
+      <div class="tl-desc">走进宇树科技，感受足式机器人与前沿科技，探索科技推动抗衰进步。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">09.13</div>
+      <div class="tl-title">全民科普月首讲</div>
+      <img src="photo_05.jpg" class="tl-img" loading="lazy" alt="科普讲座合影">
+      <div class="tl-desc">2026年度全民科普月首场科普讲座顺利举办，防病重于治病理念深入人心。</div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-date">11月</div>
+      <div class="tl-title">具身智能+中医技术</div>
+      <div class="tl-desc">跨界融合，持续探索抗衰技术的创新应用。</div>
+    </div>
+  </div>
+</div>
+
+<div class="page stats fade-in">
+  <h3>数字看这十年</h3>
+  <div class="stat-grid">
+    <div class="stat-card"><span class="stat-num">9+</span><span class="stat-text">年度活动</span></div>
+    <div class="stat-card"><span class="stat-num">3项</span><span class="stat-text">文化成果</span></div>
+    <div class="stat-card"><span class="stat-num">8场</span><span class="stat-text">公益科普</span></div>
+    <div class="stat-card"><span class="stat-num">10年</span><span class="stat-text">创新坚守</span></div>
+  </div>
+</div>
+
+<div class="page culture">
+  <div class="cul-card fade-in"><h4>🎵 十周年主题会歌</h4><p>踏歌而行，唱响十年抗衰心声。</p></div>
+  <div class="cul-card fade-in"><h4>✍️ 十周年主题征文</h4><p>以笔为媒，记录与分会共同成长的十年故事与思考。</p></div>
+  <div class="cul-card fade-in"><h4>🎗️ 8场公益科普 · 贯穿全年</h4><p>从年初到岁末，8场公益科普贯穿全年。</p></div>
+</div>
+
+<div class="page footer fade-in">
+  <div class="icon">🧨</div>
+  <h3>踏歌而行 · 共启新程</h3>
+  <div class="msg">
+    <p>此间情谊深如潭水，耕耘重如松柏。新的一年，愿我们继续以"上医治未病"为灯、以创新为桨，共筑长青之业，共守生命之树，让抗衰关怀走进千家万户。</p>
+    <p>祝大家新年快乐，身体健康，阖家幸福，岁月无恙！</p>
+  </div>
+  <div class="logo-end"><img src="logo.png" alt="分会logo"></div>
+  <div class="sign">
+    <span>中国抗衰老促进会创新与应用分会</span>
+    <span>创新与应用分会 办公室 谨贺</span>
+    <span>2027 · 元旦</span>
+  </div>
+</div>
+
+<script>
+// 滚动淡入动画（兼容安卓低版本）
+(function(){
+  if(!('IntersectionObserver' in window)){
+    document.querySelectorAll('.fade-in').forEach(function(el){el.classList.add('visible')});
+    return;
+  }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.12});
+  document.querySelectorAll('.fade-in').forEach(function(el){obs.observe(el)});
+})();
+</script>
+</body>
+</html>
